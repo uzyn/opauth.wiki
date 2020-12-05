@@ -176,6 +176,7 @@ Requested strategies:
 - Youtube
 - Goodreads
 - Edmodo
+- Keycloak (http://www.keycloak.org/)
 
 Can't find a strategy? Edit this wiki and make a request.
 
