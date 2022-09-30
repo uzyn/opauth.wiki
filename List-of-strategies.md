@@ -167,6 +167,8 @@ Generic:
 
 Requested strategies:
 -----------
+
+- Apple ID
 - CAS
 - LDAP/S
 - Mozilla Persona
